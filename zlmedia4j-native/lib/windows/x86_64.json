@@ -1,0 +1,33 @@
+{
+  "sourceRepository": "https://github.com/jetlinks-v2/jetlinks-ai-media-engine",
+  "sourceRevision": "56a0198375ad52b209317d9214e4c02a2e262be0",
+  "sourceDirty": false,
+  "platform": "windows-x86_64",
+  "archiveSha256": "7df2d5b4d46acc534c29697ebbbdc790bfc59addeb5705ed56c6d1a98968b666",
+  "filesSha256": {
+    "MediaServer.exe": "9fe509c1696f93928f01e28e43d91eaa7b1536f949efed04c6a07f58d5ba6d34",
+    "libgcc_s_seh-1.dll": "c8115d17b97b07eee938e61023d552123f76c52e5b02db9153832959fdd4a2a8",
+    "libstdc++-6.dll": "77789515e7b194829d442b80016b6598d7aaad70be58d3e5e2516c04d9070c69",
+    "libwinpthread-1.dll": "413cbf354a6e89a9ecc60e4852788d914ea55c63cfad98543f4ee44dddeccfd4",
+    "libcrypto-3-x64.dll": "4a3ae88d4488ea8fa4cb7f458553b327475207a6542af1f9b9d7b1fa08c57efb",
+    "libssl-3-x64.dll": "69275cac1c4f169bd404f28ec2c4fb88f9ca7466c4e5911ea9e9bc8541208994",
+    "libsrtp2-1.dll": "5a44b454cca430cb65cac6a006e4324ad5fbc9e7cc03101e787af82106e9cd94"
+  },
+  "enabledFeatures": [
+    "ENABLE_OPENSSL",
+    "ENABLE_WEBRTC",
+    "ENABLE_SRT",
+    "ENABLE_HLS",
+    "ENABLE_MP4",
+    "ENABLE_RTPPROXY"
+  ],
+  "sctpEnabled": false,
+  "pythonEnabled": false,
+  "verification": [
+    "Windows Release build and native diagnostic unit target",
+    "21 real RTSP control/CSeq cases including custom-header conflicts",
+    "packaged executable --help and 3 forced-parent-exit lifecycle cases",
+    "Linux21 RTSP and22 diagnostic HTTP groups; unchanged Provider/probe exit evidence reused",
+    "GB28181/ONVIF live decode68/84 frames; current-instance samples, capture/archive and owned-resource cleanup"
+  ]
+}
