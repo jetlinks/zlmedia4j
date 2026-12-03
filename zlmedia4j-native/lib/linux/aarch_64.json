@@ -1,0 +1,46 @@
+{
+  "sourceRepository": "https://github.com/jetlinks-v2/jetlinks-ai-media-engine",
+  "sourceRevision": "56a0198375ad52b209317d9214e4c02a2e262be0",
+  "sourceDirty": false,
+  "platform": "linux-aarch_64",
+  "enabledFeatures": [
+    "ENABLE_OPENSSL",
+    "ENABLE_WEBRTC",
+    "ENABLE_SRT",
+    "ENABLE_HLS",
+    "ENABLE_MP4",
+    "ENABLE_RTPPROXY"
+  ],
+  "sctpEnabled": false,
+  "pythonEnabled": false,
+  "filesSha256": {
+    "MediaServer": "ec804b2dd60a3db9b4fe1ece3d262532aa31101ee6e7e5f99c6fa1b5191e4266"
+  },
+  "verification": [
+    "test_media_diagnostic",
+    "test_diagnostic_probe_executor",
+    "test_rtp_reconnect_lifecycle",
+    "test_provider_task_gate",
+    "test_provider_lifecycle",
+    "test_provider_source_queue",
+    "test_provider_runtime_terminal",
+    "test_server_exit_cleanup",
+    "test_ai_source_diagnostic_policy",
+    "test_rtsp_control_socket",
+    "MediaServer --help"
+  ],
+  "minimumGlibc": "2.17",
+  "linkedLibraries": [
+    "linux-vdso.so.1 =>  (0x0000ffffac584000)",
+    "\tlibdl.so.2 => /lib64/libdl.so.2 (0x0000ffffac535000)",
+    "\tlibpthread.so.0 => /lib64/libpthread.so.0 (0x0000ffffac500000)",
+    "\tlibm.so.6 => /lib64/libm.so.6 (0x0000ffffac44f000)",
+    "\tlibc.so.6 => /lib64/libc.so.6 (0x0000ffffac2c9000)",
+    "\t/lib/ld-linux-aarch64.so.1 (0x0000ffffac556000)"
+  ],
+  "dependencyArchivesSha256": {
+    "openssl.tar.gz": "d80c34f5cf902dccf1f1b5df5ebb86d0392e37049e5d73df1b3abae72e4ffe8b",
+    "libsrtp.tar.gz": "bf641aa654861be10570bfc137d1441283822418e9757dc71ebb69a6cf84ea6b"
+  },
+  "archiveSha256": "eeefd33383e14832cd26c58cab9bcd28c749d28557379b5217f4dbf9c225c42b"
+}
