@@ -52,6 +52,12 @@ mvn -f zlmedia4j-native/pom.xml clean package -Pbuild-all-native -DskipTests
 
 单平台使用 `windows-x86_64`、`linux-x86_64` 或 `linux-aarch_64`，保留现有 `org.jetlinks:zlmedia4j-native` 坐标和 classifier。内嵌服务可能复用已经解压的运行目录；替换 JAR 后需核对实际执行文件的摘要，更新时先停止对应实例，再只替换可执行文件及动态库，保留配置和业务数据。
 
+## Maven 快照发布
+
+向 `jetlinks/zlmedia4j` 的 `1.1.x` 分支推送时，[发布工作流](.github/workflows/maven-publish.yml) 在 GitHub 托管的 `ubuntu-latest` 上使用 JDK 17 和 Maven Wrapper 构建全部模块。`build-all-native` 会同时打包各平台的原生制品。正式版本跳过部署，Linux 测试由独立工作流执行。
+
+发布需要 GitHub Actions 密钥 `MAVEN_USERNAME` 和 `MAVEN_PASSWORD`，对应根 POM 中的 `snapshots` 仓库。
+
 ## 使用
 
 ```java
